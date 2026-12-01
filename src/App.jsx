@@ -2402,8 +2402,7 @@ function TutorDashboard({ user }) {
 
             <p className="muted tiny">
               Google Meet hosts the video call;
-              LessonBilly does not control meeting
-              length.
+              LessonBilly does not control meeting length.
             </p>
           </section>
 
